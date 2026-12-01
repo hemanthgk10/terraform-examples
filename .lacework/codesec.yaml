@@ -2,7 +2,7 @@ default:
   sca:
     enabled: true
     pullRequest:
-      statusCheck: disabled
+      statusCheck: high
       statusComments: high
   iac:
     enabled: true
